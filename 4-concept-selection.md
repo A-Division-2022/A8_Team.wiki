@@ -24,3 +24,32 @@
 |+ score |||||
 |-score|||||
 |Total score |||||
+
+4.3 selected concept
+---------------
+
+concept 1
+------
+
+![WhatsApp Image 2023-01-04 at 08 40 03](https://user-images.githubusercontent.com/120017696/210498569-c9e7e039-562b-4621-874c-073f5b38d3f3.jpg)
+
+4.4 Functional clustering
+-------------------------
+
+
+
+
+
+4.5 Sub-Function list
+---------------------
+|Sl.no.| Sub Functions|
+|------|--------------|
+|1.||
+|2.||
+|3.||
+
+4.6 interaction details
+
+
+
+
