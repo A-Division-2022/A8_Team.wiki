@@ -5,12 +5,12 @@
 ---------------------------------
 |Sl.no.| objective | weightage|
 |------|-----------|----------|
-|1.|Asethetic||
-|2.|weight||
-|3.|cost||
-|4.|Instalation ||
-|5.|Maintanece||
-|6.|Ease to use||
+|1.|Asethetic|4|
+|2.|weight|5|
+|3.|cost|6|
+|4.|Instalation |8|
+|5.|Maintanece|7|
+|6.|Ease to use|8|
 
 ## 4.2 Pugh chart 
 |objective| weightage| concept 1 |concept 2| concept 3|
@@ -49,6 +49,29 @@ concept 1
 |3.||
 
 4.6 interaction details
+|Sub system 1| sub-system2| sub-system3|
+|------------|------------|------------|
+|Data Interaction|||
+|spatial Interaction|||
+|Energy Interaction|||
+
+
+|Sub system 2| sub-system1| sub-system3|
+|------------|------------|------------|
+|Data Interaction|||
+|spatial Interaction|||
+|Energy Interaction|||
+
+
+|Sub system 3| sub-system2| sub-system1|
+|------------|------------|------------|
+|Data Interaction|||
+|spatial Interaction|||
+|Energy Interaction|||
+
+
+
+
 
 
 
