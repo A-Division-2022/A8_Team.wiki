@@ -15,9 +15,9 @@
 ## 4.2 Pugh chart 
 |objective| weightage| concept 1 |concept 2| concept 3|
 |---------|----------|-----------|---------|----------|
-|Aesthetic|5 |Datum |
-|weight|||||
-|cost|||||
+|Aesthetic|4 |+ |datum|-|
+|weight|5||||
+|cost|6||||
 |Installation|||||
 |Maintanence|||||
 |Ease to use|||||
