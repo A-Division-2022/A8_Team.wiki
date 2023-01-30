@@ -5,4 +5,4 @@
 |-----|----|------|-------|-------|-----|
 | 1.  |Gunjan S.M| Chemical Engineering|Plot.no 293, 3rd cross BASAV colony, Belagum-590010| Gaming and Traveling|<img src="https://user-images.githubusercontent.com/120017674/206920532-9c509c22-fa70-4579-bce6-158b81ef668e.jpg" height="100" width="100"/>|
 | 2   | Sneha Bakale | Civil Engineering| Examba, ChikKodi-591201|Singing and Listening music|<img src="https://user-images.githubusercontent.com/120017674/206921045-3c821548-858e-4bb7-8b84-51574099171f.jpg" height="100" width="100"/>|
-| 3| Ashwath Mavinkoppa| Mechanical Engineering |House no 1243/B Burud galli khanapur dist belgavi|Listening music|<img src=" https://user-images.githubusercontent.com/120017696/212021107-4ce452a8-e592-4188-93f1-e5bd5f8ed4c6.jpg" height="100" width="100"/>| 
+| 3| Ashwath Mavinkoppa| Mechanical Engineering |House no 1243/B Burud galli Khanapur dist belgavi|Listening music|<img src=" https://user-images.githubusercontent.com/120017696/212021107-4ce452a8-e592-4188-93f1-e5bd5f8ed4c6.jpg" height="100" width="100"/>| 
