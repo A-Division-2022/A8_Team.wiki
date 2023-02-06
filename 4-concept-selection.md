@@ -16,14 +16,14 @@
 |Objective| Weightage| Concept 1 |Concept 2| Concept 3|
 |---------|----------|-----------|---------|----------|
 |Aesthetic|4 |-|Datum|+|
-|Weight|5|+||-|
-|Cost|6|+||+|
-|Installation|8|+||-|
-|Maintanence|7|+||--|
-|Ease to use|8|+||+|
-|+ Score |34||||
-|-Score|4||||
-|Total score |30||||
+|Weight|5|+|0|-|
+|Cost|6|+|0|+|
+|Installation|8|+|0|-|
+|Maintanence|7|+|0|--|
+|Ease to use|8|+|0|+|
+|+ Score ||34|0||
+|-Score|4||0||
+|Total score ||30|0||
 
 4.3 Selected concept
 ---------------
