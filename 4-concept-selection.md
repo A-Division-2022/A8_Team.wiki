@@ -22,7 +22,7 @@
 |Maintanence|7|+|0|--|
 |Ease to use|8|+|0|+|
 |+ Score ||34|0||
-|-Score|4||0||
+|-Score||4|0||
 |Total score ||30|0||
 
 4.3 Selected concept
