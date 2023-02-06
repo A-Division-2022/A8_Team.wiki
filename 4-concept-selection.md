@@ -21,9 +21,9 @@
 |Installation|8|+||-|
 |Maintanence|7|+||--|
 |Ease to use|8|+||+|
-|+ score |||||
-|-score|||||
-|Total score |||||
+|+ score |34||||
+|-score|4||||
+|Total score |30||||
 
 4.3 selected concept
 ---------------
