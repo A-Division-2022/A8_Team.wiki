@@ -18,9 +18,9 @@
 |Aesthetic|4 |+ |datum|-|
 |weight|5||||
 |cost|6||||
-|Installation|||||
-|Maintanence|||||
-|Ease to use|||||
+|Installation|8||||
+|Maintanence|7||||
+|Ease to use|8||||
 |+ score |||||
 |-score|||||
 |Total score |||||
