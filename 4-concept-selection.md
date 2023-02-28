@@ -30,11 +30,7 @@
 
 Concept 1
 ------
-![WhatsApp Image 2023-01-04 at 08 40 03](https://user-images.githubusercontent.com/120017696/212036549-eddd926c-c22f-4ce5-8b05-aacaca37916c.jpg)
-
-
-
-
+<img src="https://user-images.githubusercontent.com/120017696/212036549-eddd926c-c22f-4ce5-8b05-aacaca37916c.jpg" height="500" width="700"/>
 
 
 
