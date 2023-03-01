@@ -1,4 +1,4 @@
-Resourse specification
+### Resourse specification
 _____________________________________
 
 |SL.NO|Components|Quantity|Images|
